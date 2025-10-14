@@ -1,4 +1,10 @@
 {
+  "name": "backend",
+  "version": "1.0.0",
   "type": "module",
-  // ... rest of your package.json
+  // "description": "My backend app"
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
 }
